@@ -1,0 +1,148 @@
+/* Genral Style */
+
+
+body {
+    margin: 0;
+    font-family: 'Segoe UI';
+}
+
+.clr {
+    clear: both;
+}
+
+.container {
+
+    width: 80%;
+
+    margin: 0 auto;
+}
+
+.float-l {
+    float: left;
+}
+
+/* Hero */
+.hero {
+    background-color: #e7e7e7;
+    /* padding: 50px 0; */
+    padding-block: 50px;
+}
+
+
+.l-side {
+    float: left;
+    width: 50%;
+
+}
+
+.l-side .hero-title h1 {
+    font-family: 'Segoe UI';
+    font-size: 75px;
+    color: #101828;
+    font-weight: 700;
+}
+
+.l-side .hero-title p {
+    font-size: 20px;
+    color: #4a5565;
+    font-weight: 400;
+}
+
+.r-side {
+    text-align: center;
+    padding-top: 55px;
+    width: 50%;
+    float: right;
+    /* background-color: teal; */
+}
+
+.r-side img {
+    border-radius: 16px;
+    width: 60%;
+}
+
+.hero-btns {
+    font-size: 18px;
+    font-weight: 500;
+    border-radius: 7px;
+    padding: 14px 22px;
+}
+
+.section-buttons .start-btn {
+    background-color: #000;
+    margin-right: 5px;
+    border-color: transparent;
+    color: white;
+
+}
+
+
+
+.section-buttons .learn-btn {
+    background-color: #eeee;
+
+
+    color: black;
+
+}
+
+/* why-choose-section */
+
+.why-choose-section {
+    padding-block: 50px;
+}
+
+.section-title {
+    text-align: center;
+}
+
+.section-title h2 {
+    font-size: 36px;
+    font-weight: 700;
+    color: #101828;
+}
+
+.section-title p {
+    font-size: 20px;
+    font-weight: 400;
+    color: #4a5565;
+}
+
+.why-choose-section .features {}
+
+.why-choose-section .features .card {
+    width: 30%;
+    text-align: center;
+    margin-right: 3.3%;
+
+
+}
+
+.why-choose-section .features .card .box {
+    background-color: navy;
+    margin-inline: auto;
+    padding-top: 1px;
+    border-radius: 12px;
+    margin-top: 25px;
+    width: 80px;
+    height: 80px;
+}
+
+.why-choose-section .features .card .box .shape {
+    width: 40px;
+    height: 40px;
+    background-color: white;
+    margin-top: 25%;
+    border-radius: 50%;
+    margin-inline: auto;
+}
+
+.bg-blue {
+    background-color: #DBEAFE;
+    border-color: #a8ceff;
+}
+
+.bg-green {
+    background-color: #D0FAE5;
+    border-color: #D0FAE5;
+}
